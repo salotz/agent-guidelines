@@ -6,6 +6,7 @@ It is a standard object on this host, not a one-off folder name.
 Agents should recognize "org", "the org repo", and "org notes" as this project.
 
 Work processes that collect or route todos start here: [Work processes](./work-processes/).
+Issue model (boards, cards, filing): [Issue tracking](./projects/issue-tracking.md).
 
 ## Identity
 
@@ -27,8 +28,13 @@ Project meta (design, contributing, agents, tooling) stays at the repository roo
 
 ### Digital work board
 
-Context-heavy computer work uses one file per item under `notes/todo/`:
+Context-heavy computer work uses one file per item under `notes/todo/`.
+This is the **life/work** board, not a per-project engineering ledger.
+Do not file tickets for a coding project (wepy, yerk, …) here.
 
+Columns:
+
+- `notes/todo/inbox/`: unreviewed work cards (keyword `inbox`)
 - `notes/todo/current/`: urgent digital issues (keep small; type keyword `todo`)
 - `notes/todo/backlog/`: committed, capacity-groomed work (keyword `backlog`)
 - `notes/todo/ideas/`: uncommitted ideas (keyword `idea`)
@@ -37,9 +43,14 @@ Context-heavy computer work uses one file per item under `notes/todo/`:
 
 `notes/incoming/` is general capture for any note kind.
 It is not a work-board column.
+It is not `todo/inbox/`.
 
 Physical / errand plate-clearing stays in Bullet Journal or phone apps.
 Do not revive a GSD-style org TODO database.
+
+Per-project engineering issues are a different board:
+[Issue tracking](./projects/issue-tracking.md).
+That specialization does not use `#+state:`; the column is the status.
 
 ### Other buckets
 

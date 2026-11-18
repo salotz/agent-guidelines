@@ -42,6 +42,9 @@ Until there is a skill install story, the documents in this directory are the co
 
 - [Org](../org.md):
   the notes project that holds the digital work board.
+- [Issue tracking](../projects/issue-tracking.md):
+  per-project engineering kanban (column is status; no `#+state:`).
+  Ready work batch consumes org cards; it does not file project issues.
 - [Host layout](../host-layout.md):
   domain trees under `~/tree`.
 - [Shell and Bimker](../shell-and-bimker.md):

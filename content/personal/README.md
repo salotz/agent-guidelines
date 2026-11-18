@@ -24,6 +24,11 @@ Load it when working on this operator's hosts or when personal context is explic
   Pointer at [work-process.md](./work-process.md) for old links.
 - [Org](./org.md):
   personal notes silo and digital work board (`yerk://personal/salotz-org`).
+- [Projects](./projects/):
+  lifecycle conventions beside a coding project
+  (not the `~/tree/…/projects` domain folder).
+  Currently [issue tracking](./projects/issue-tracking.md)
+  (Denote kanban; column is status; no `#+state:`).
 - [Shell Configuration and Bimker](./shell-and-bimker.md):
   bimhaw-managed shell config and the `~/.bimker` host configuration repo.
 - [Host Layout](./host-layout.md):
