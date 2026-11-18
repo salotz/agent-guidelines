@@ -40,6 +40,8 @@ For authorship and maintenance of software projects (comments, commits, branchin
 
 For structuring software documentation (Diátaxis: tutorials, how-to guides, reference, explanation), see [Software Documentation](./software/documentation.md).
 
+For standalone CUE modules (layout, imports, local replaces, schema authoring), see [Developing with CUE](./software/cue.md).
+
 Software topic hub: [Software](./software/).
 
 ## Writing

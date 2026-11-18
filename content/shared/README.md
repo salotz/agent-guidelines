@@ -21,7 +21,8 @@ Safe to import into projects and share with others.
   ([guidelines](./software/guidelines.md),
   [documentation](./software/documentation.md),
   [CLI UX](./software/cli-ux.md),
-  [CLI applications](./software/cli-applications.md))
+  [CLI applications](./software/cli-applications.md),
+  [CUE](./software/cue.md))
 - [Blob Management](./blob-management.md):
   large/opaque files alongside VCS history (prefer DVC over git-lfs for new projects)
 - [Markdown style guide](./markdown-style-guide.md):

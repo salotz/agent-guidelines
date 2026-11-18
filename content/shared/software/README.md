@@ -14,6 +14,10 @@ Load these when the work is software (implementation, review, tests, project doc
   interaction design (help, output, errors, flags; clig.dev)
 - [CLI and application patterns](./cli-applications.md):
   product shape for shippable CLIs (layers, config/catalog, env, identity, resources, versioning, release)
+- [Developing with CUE](./cue.md):
+  standalone CUE modules (module vs package vs file, layout, `replaceWith`, schema authoring)
+- [CUE glossary](./cue-glossary.md):
+  CUE module/package/file terms for that guide (not the shared agent glossary)
 
 ### When the artifact is a CLI
 

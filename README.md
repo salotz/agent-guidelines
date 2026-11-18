@@ -33,7 +33,8 @@ See the [shared glossary](./content/shared/glossary.md) for definition of specif
   ([guidelines](./content/shared/software/guidelines.md),
   [documentation](./content/shared/software/documentation.md),
   [CLI UX](./content/shared/software/cli-ux.md),
-  [CLI applications](./content/shared/software/cli-applications.md)).
+  [CLI applications](./content/shared/software/cli-applications.md),
+  [CUE](./content/shared/software/cue.md)).
 - [Blob Management](./content/shared/blob-management.md):
   Large or opaque files managed alongside repository history (prefer DVC over git-lfs for new projects).
 - [Markdown style guide](./content/shared/markdown-style-guide.md):
