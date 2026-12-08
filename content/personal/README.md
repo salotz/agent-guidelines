@@ -33,8 +33,11 @@ Load it when working on this operator's hosts or when personal context is explic
   bimhaw-managed shell config and the `~/.bimker` host configuration repo.
 - [Host Layout](./host-layout.md):
   domain trees under `~/tree` and related path conventions (extends salotz RFCs 22–26).
+- [Android, Flutter, and eink](./android-flutter-eink.md):
+  Dart/Flutter, standard Android, and Boox-class eink apps
+  (shared host SDK, named AVDs, pitchfork emulator loop).
 - [skills/](./skills/):
-  personal agent skills (e.g. remote repo cacher).
+  personal agent skills (e.g. remote repo cacher, android-flutter-eink).
 
 ## Relationship to shared
 
