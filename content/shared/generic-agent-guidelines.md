@@ -34,6 +34,12 @@ Respect bootstrap → project install → preload order when a project defines t
 
 For large or opaque repository files that need tooling beyond normal VCS operation, see [Blob Management](./blob-management.md).
 
+## Advisories
+
+Standing, brief policy on ecosystem-state choices (for example git object format).
+See [Advisories](./advisories.md).
+Follow those defaults unless the operator overrides them for the task.
+
 ## Software
 
 For authorship and maintenance of software projects (comments, commits, branching, tests), see [Software Guidelines](./software/guidelines.md).

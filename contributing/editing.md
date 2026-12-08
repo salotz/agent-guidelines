@@ -27,4 +27,6 @@ not mixed into agent bootloaders?
 
 Do new cross-cutting shared topics get their own `content/shared/*.md` file plus a thin hub link (for example from `generic-agent-guidelines.md` and the root `README.md`), instead of bloating the generic hub?
 
+Do new ecosystem-state policies (preview features, hash formats, similar time-bound defaults) get a brief entry in `content/shared/advisories.md`, not a new guideline file, unless the topic needs a full document (blob-management scale)?
+
 Do new operator topics get a sibling `content/operator/*.md` plus links from `content/operator/README.md` and the root `README.md`?

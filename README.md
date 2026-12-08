@@ -37,6 +37,8 @@ See the [shared glossary](./content/shared/glossary.md) for definition of specif
   [CUE](./content/shared/software/cue.md)).
 - [Blob Management](./content/shared/blob-management.md):
   Large or opaque files managed alongside repository history (prefer DVC over git-lfs for new projects).
+- [Advisories](./content/shared/advisories.md):
+  Brief standing policy on ecosystem-state choices (for example git object format).
 - [Markdown style guide](./content/shared/markdown-style-guide.md):
   GFM dialect, wrapping, fences, tables, and related formatting rules.
 - [Writing for humans](./content/shared/writing-for-humans.md):

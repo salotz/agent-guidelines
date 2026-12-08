@@ -45,7 +45,7 @@ When the task is designing or reproducing agent CLI sandboxing on a host, read `
 
 - Compacted external summaries: [content/shared/summaries](./content/shared/summaries)
 - Glossary: [content/shared/glossary.md](./content/shared/glossary.md)
-- Topic examples: [project-management-and-tooling.md](./content/shared/project-management-and-tooling.md), [blob-management.md](./content/shared/blob-management.md)
+- Topic examples: [project-management-and-tooling.md](./content/shared/project-management-and-tooling.md), [blob-management.md](./content/shared/blob-management.md), [advisories.md](./content/shared/advisories.md)
 - Generic stack: [content/templates/generic-project.md](./content/templates/generic-project.md)
 - Skills: [content/personal/skills/](./content/personal/skills/), [content/shared/skills/](./content/shared/skills/)
 

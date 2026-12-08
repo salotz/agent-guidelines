@@ -8,6 +8,8 @@ These guidelines are not specific to any particular software language or type of
 
 Use [git](https://git-scm.com/) for version control.
 
+Keep SHA-1 as the object format for real repositories unless an [advisory](../shared/advisories.md#git-object-format-sha-256) says otherwise.
+
 ## Tooling package manager
 
 Use [mise](https://mise.jdx.dev/) ([summary](../shared/summaries/mise.md)) for project-specific tooling package management.

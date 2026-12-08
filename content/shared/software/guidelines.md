@@ -12,6 +12,11 @@ Hub: [Software](./README.md).
 
 Requirements for generic coding tasks.
 
+### Git object format
+
+Default SHA-1 for real repositories.
+See [Advisories](../advisories.md#git-object-format-sha-256).
+
 ### Git working tree vs index
 
 Unless the operator explicitly asks to stage or commit:

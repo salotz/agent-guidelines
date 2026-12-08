@@ -25,6 +25,8 @@ Safe to import into projects and share with others.
   [CUE](./software/cue.md))
 - [Blob Management](./blob-management.md):
   large/opaque files alongside VCS history (prefer DVC over git-lfs for new projects)
+- [Advisories](./advisories.md):
+  brief standing policy on ecosystem-state choices (for example git object format)
 - [Markdown style guide](./markdown-style-guide.md):
   GFM dialect, wrapping, fences, tables
 - [Writing for humans](./writing-for-humans.md):
