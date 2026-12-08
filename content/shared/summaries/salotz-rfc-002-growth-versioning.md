@@ -29,7 +29,7 @@ Commit trailers (`Change`, `Audience`, …) are preferred structured metadata wh
 
 ## Do not conflate
 
-- Product `B.R.G` ≠ API resource `apiVersion` (e.g. `app/v1`)
+- Product `B.R.G` ≠ API resource `apiVersion` ([RFC 039](./salotz-rfc-039-schema-versioning.md) `group/v1alpha1`)
 - Product `B.R.G` ≠ `.appinfo/meta.toml` document `version` (RFC 030)
 
 ## See also

@@ -263,7 +263,7 @@ Repo reference docs summarize and point; they must not become a second hand-main
 | Surface | Scheme (salotz default) |
 | --- | --- |
 | Product / binary | [Growth Versioning](../summaries/salotz-rfc-002-growth-versioning.md) `B.R.G`—SemVer-*shaped*, different meanings |
-| API resources | `app/v1`-style generation; bump on resource schema breaks |
+| API resources | [RFC 039](https://github.com/salotz/rfcs/tree/master/rfcs/salotz.039_schema-versioning) `group/v1alpha1` (then beta / `vN`); bump on resource schema breaks |
 | `.appinfo` `version` | RFC 030 document version |
 
 - Release tags: `vB.R.G`.
