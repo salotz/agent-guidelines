@@ -162,6 +162,36 @@ Haskell passes:
 The classification pass **does** group spaced infix by first-character precedence.
 Read that as “no language semantics,” not “flat operator list.”
 
+## What uses it
+
+Rex is the notation.
+Almost nothing outside Plunder consumes it.
+
+- **Sire**: the one real language.
+  Lisp/ML-ish, Rex surface, macros, types as macros.
+  Open sources: [xocore-tech/PLAN `sire/*.sire`](https://github.com/xocore-tech/PLAN/tree/master/sire)
+  (hitchhiker trees, JSON, HTTP, todo demo, boot, Wisp-in-Sire).
+  Sample also at `sol-plunder/rex/ctx/hitch.sire`.
+- **Runa**: named as a second user-facing language in the PLAN README.
+  No public tree found.
+- **Parsers**: Haskell [`sol-plunder/rex`](https://github.com/sol-plunder/rex);
+  C [`PLAN/neorex/rex.c`](https://github.com/xocore-tech/PLAN/tree/master/neorex)
+  (incomplete);
+  Rex-in-Wisp is on the PLAN roadmap, not done.
+- **Not Rex**: Wisp (`.lisp` PLAN assembler),
+  Reaver (`.rvr` Scheme on PLAN),
+  PLAN VM / Pins / Silo / Seal.
+- **XOCore**: public artifact is PLANVM, not a shipping Rex app.
+  axsys `RexGPU` is a name collision.
+
+If you need an example of Rex as a *language surface*, read a `.sire` file, not the Rex README examples.
+
+Rex does **not** require PLAN.
+A scripting language or Shake-like build DSL can use Rex trees on GHC, Lua, Guile, or Python.
+PLAN is an Urbit-class image VM;
+see [plan-vm.md](./plan-vm.md).
+Do not pick PLAN as a CPython/Lua stand-in.
+
 ## Agent notes
 
 - Load this summary before fetching the GitHub tree for ordinary questions
