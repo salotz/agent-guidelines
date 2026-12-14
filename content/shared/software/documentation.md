@@ -99,6 +99,24 @@ See [Writing Contributor Documentation](../writing-contributing.md#dont-recapitu
 - Markdown mechanics: [Markdown style guide](../markdown-style-guide.md)
 - Code in docs: comment and snippet habits aligned with [Software Guidelines — Source Comments](./guidelines.md#source-comments) and the code-snippet notes in technical writing
 
+### Every published page is in the primary nav
+
+Do not ship a page that the reader cannot find from the **primary navigation**
+(the sidebar on Starlight-like sites, or the equivalent persistent nav).
+
+Hidden pages are a defect:
+
+- Hub or index routes whose only inbound link is a splash or hero CTA
+- URLs that exist because a generator made them, with no sidebar entry
+- Duplicate “overview” pages that restate a group the sidebar already lists
+
+If a collection needs an overview, that overview **is** a sidebar item
+(usually the first child of the group).
+Splash buttons and in-prose links must use **those same URLs**.
+
+When you add a `src/pages` (or similar) route, add the sidebar entry in the **same change**.
+Do not leave “we will wire nav later” pages on a live tree.
+
 ### Agent habits
 
 When asked to “add docs,” “write a README,” or “document this API”:

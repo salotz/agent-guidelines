@@ -122,6 +122,61 @@ Do not keep both a path prefix and an apex domain.
 
 Agents do not trigger deploy workflows unless asked.
 
+## Docs chrome
+
+Layout taste for documentation sites (Starlight and similar).
+Navigation completeness is in [Software Documentation](./documentation.md#every-published-page-is-in-the-primary-nav).
+
+### Splash vs docs
+
+The **splash / marketing landing** stays the framework default:
+centered, wide measure (Starlight splash is about `67.5rem`).
+
+Do **not** apply the docs column to the splash page.
+A left-aligned 80–90ch column on a hero page looks like a broken landing.
+
+**Docs, tutorials, and reference** use a readable measure of about **80–90 columns**.
+`ch` is the right CSS unit (width of `0` in the current font).
+With a sidebar present, **left-align** that column.
+Leftover viewport width is a gutter, not a reason to stretch body prose.
+
+### Wide widgets
+
+Do not widen the whole content column because one widget is cramped
+(code with side annotations, a wide table).
+
+Keep prose at the measure.
+Let **that widget** use the leftover margin
+(for side annotations: code stays ~90ch, notes fill out to the right rail).
+
+### Sidebar folding
+
+Collapsing the **whole left nav** so the main column grows is useful.
+
+Collapsing every nav **group** by default is a different control and usually the wrong one.
+Do not turn on group-collapse as a substitute for a fold-the-rail control.
+
+Do not fold the right-hand “On this page” rail unless the operator asks.
+A half-folded TOC is worse than a full one.
+
+### Controls look like controls
+
+Actions meant to be clicked (hero links, module backlinks) need a
+**button or outlined box**, not bare text.
+
+Once the control is already a link, do not add extra label noise
+(for example an “OVERVIEW” suffix).
+Muted underline plus hover accent is enough.
+
+In-page anchors must be visible: use CSS `:target` highlighting so the
+current fragment is obvious after a click.
+
+### Landing copy
+
+Do not rewrite operator-authored splash copy (tagline, feature cards, titles)
+unless asked.
+Layout, hrefs, and chrome are fair game when the task is the site.
+
 ## What not to do
 
 - Scaffold `npm create astro` defaults onto port 4321 on a shared host.
@@ -129,3 +184,7 @@ Agents do not trigger deploy workflows unless asked.
 - Set Pitchfork `namespace` to the inner folder (`website`) when the yerk replica is `master`.
 - Enable Pitchfork shell auto-start or the reverse proxy from an agent session.
 - Put bootstrap tutorials in `package.json` or `mise.toml`.
+- Publish a page that is missing from the primary sidebar
+  (see [Software Documentation](./documentation.md#every-published-page-is-in-the-primary-nav)).
+- Apply the docs column (narrow, left-aligned) to the splash landing.
+- Stretch all prose to fill the viewport because one widget needed width.

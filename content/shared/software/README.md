@@ -9,7 +9,8 @@ Load these when the work is software (implementation, review, tests, project doc
 - [Guidelines](./guidelines.md):
   process and authorship (git hygiene, codetags, comments, commits, branching, tests, coverage)
 - [Documentation](./documentation.md):
-  structure software docs with [Diátaxis](https://diataxis.fr/) (tutorials, how-to guides, reference, explanation)
+  structure software docs with [Diátaxis](https://diataxis.fr/) (tutorials, how-to guides, reference, explanation);
+  every published page is in the primary nav
 - [CLI UX](./cli-ux.md):
   interaction design (help, output, errors, flags; clig.dev)
 - [CLI and application patterns](./cli-applications.md):
@@ -21,7 +22,7 @@ Load these when the work is software (implementation, review, tests, project doc
 - [Local development services](./local-dev-services.md):
   Pitchfork, port tranches, `$PORT`, and how not to collide across projects
 - [Websites](./websites.md):
-  Astro (or similar) sites: nested `website/` vs whole-project, load existing Markdown, mise/npm, Pitchfork namespace from the yerk replica
+  Astro (or similar) sites: nested `website/` vs whole-project, load existing Markdown, mise/npm, Pitchfork namespace from the yerk replica, docs chrome (splash vs column, fold the rail not the groups)
 
 ### When the artifact is a CLI
 
