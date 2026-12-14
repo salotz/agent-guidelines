@@ -13,7 +13,7 @@ Load with [CLI UX](./cli-ux.md) when implementing or reviewing a CLI.
 
 **In:** single- or few-binary CLIs; host-global or multi-project tools with config, catalogs, and machine-readable output.
 
-**Out:** web/API server product design (reuse resource ideas only where they fit); GUIs; language choice (Go is common for standalone binaries; not required).
+**Out:** web/API server product design (reuse resource ideas only where they fit); GUIs (see [Linux desktop GUI apps](./linux-desktop-apps.md)); language choice (Go is common for standalone binaries; not required).
 
 ## Product spine before code
 

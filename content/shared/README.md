@@ -22,7 +22,10 @@ Safe to import into projects and share with others.
   [documentation](./software/documentation.md),
   [CLI UX](./software/cli-ux.md),
   [CLI applications](./software/cli-applications.md),
-  [CUE](./software/cue.md))
+  [CUE](./software/cue.md),
+  [local development services](./software/local-dev-services.md),
+  [websites](./software/websites.md),
+  [Linux desktop GUI apps](./software/linux-desktop-apps.md))
 - [Blob Management](./blob-management.md):
   large/opaque files alongside VCS history (prefer DVC over git-lfs for new projects)
 - [Advisories](./advisories.md):

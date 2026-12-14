@@ -34,7 +34,9 @@ See the [shared glossary](./content/shared/glossary.md) for definition of specif
   [documentation](./content/shared/software/documentation.md),
   [CLI UX](./content/shared/software/cli-ux.md),
   [CLI applications](./content/shared/software/cli-applications.md),
-  [CUE](./content/shared/software/cue.md)).
+  [CUE](./content/shared/software/cue.md),
+  [websites](./content/shared/software/websites.md),
+  [Linux desktop GUI apps](./content/shared/software/linux-desktop-apps.md)).
 - [Blob Management](./content/shared/blob-management.md):
   Large or opaque files managed alongside repository history (prefer DVC over git-lfs for new projects).
 - [Advisories](./content/shared/advisories.md):

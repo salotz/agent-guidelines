@@ -33,9 +33,14 @@ Load it when working on this operator's hosts or when personal context is explic
   bimhaw-managed shell config and the `~/.bimker` host configuration repo.
 - [Host Layout](./host-layout.md):
   domain trees under `~/tree` and related path conventions (extends salotz RFCs 22–26).
+- [Local development ports](./local-dev-ports.md):
+  host TCP tranche catalog (`~/.bimker/lib/configs/yerk/ports.toml`) for Pitchfork and similar daemons.
 - [Android, Flutter, and eink](./android-flutter-eink.md):
   Dart/Flutter, standard Android, and Boox-class eink apps
   (shared host SDK, named AVDs, pitchfork emulator loop).
+- [Linux desktop GUI apps](./linux-desktop-apps.md):
+  host lanes for this operator (Flatpak, AppImage+XDG, `~/.local/opt`);
+  portable rules in [shared](../shared/software/linux-desktop-apps.md).
 - [skills/](./skills/):
   personal agent skills (e.g. remote repo cacher, android-flutter-eink).
 

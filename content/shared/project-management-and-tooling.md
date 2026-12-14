@@ -12,6 +12,7 @@ Generic rules for how agents (and humans) structure **project tooling** and **ma
 | Where binaries and agent-generated data live on disk | [salotz RFC 24](https://github.com/salotz/rfcs/tree/master/rfcs/salotz.024_extended_xdg_base_directory) ([summary](./summaries/salotz-rfc-024-extended-xdg-base-directory.md)) |
 | Concrete default stack for new projects | [Generic project template](../templates/generic-project.md) |
 | **This document** | In-repo tooling contracts, config-file style, bootstrap/preload, and how automation invokes tools |
+| Local daemons / TCP ports | [Local development services](./software/local-dev-services.md); host catalog [Local development ports](../personal/local-dev-ports.md) |
 
 ## Config and tooling files stay content-focused
 

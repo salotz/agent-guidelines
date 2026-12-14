@@ -25,6 +25,11 @@ Do not attempt to refactor or change the structure unless specifically asked and
 Of particular interest is the shell configuration which is at `~/.bimker/bimhaw`.
 Refer to the [bimhaw](https://github.com/salotz/bimhaw) documentation for instructions on modifying this for all shell configuration tasks.
 
+Loopback port reservations for local daemons are handwritten in
+[`lib/configs/yerk/ports.toml`](~/.bimker/lib/configs/yerk/ports.toml)
+(not XDG yerk config).
+See [Local development ports](./local-dev-ports.md).
+
 ### Agent CLI sandboxing (goose)
 
 Bimker owns installers and PATH wrappers that run the goose CLI under landrun by default (real binary under `~/.local/opt`, wrappers on `~/.local/bin`).

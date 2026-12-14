@@ -30,6 +30,7 @@ See personal getting-started.
      notes silo and digital work board (`yerk://personal/salotz-org`)
    - `personal/shell-and-bimker.md`
    - `personal/host-layout.md`
+   - `personal/local-dev-ports.md` when starting or assigning local TCP daemons
    - `personal/skills/` as relevant to the task
 
 If the guidelines repo is not already in context,

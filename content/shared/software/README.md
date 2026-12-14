@@ -18,8 +18,18 @@ Load these when the work is software (implementation, review, tests, project doc
   standalone CUE modules (module vs package vs file, layout, `replaceWith`, schema authoring)
 - [CUE glossary](./cue-glossary.md):
   CUE module/package/file terms for that guide (not the shared agent glossary)
+- [Local development services](./local-dev-services.md):
+  Pitchfork, port tranches, `$PORT`, and how not to collide across projects
+- [Websites](./websites.md):
+  Astro (or similar) sites: nested `website/` vs whole-project, load existing Markdown, mise/npm, Pitchfork namespace from the yerk replica
 
 ### When the artifact is a CLI
 
 Load **both** [CLI UX](./cli-ux.md) and [CLI and application patterns](./cli-applications.md), plus process/docs above.
 UX is how the tool feels in a terminal; application patterns are how it is structured, configured, versioned, and released.
+
+### When the artifact is a Linux GUI
+
+Load [Linux desktop GUI apps](./linux-desktop-apps.md).
+That is delivery and install (AppImage, Flatpak, XDG), not toolkit choice.
+Host lanes (which store this machine already uses) are in personal guidelines when that context is loaded.

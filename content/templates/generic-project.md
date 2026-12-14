@@ -84,6 +84,13 @@ Projects should follow the guidelines in the [shared guidelines](../shared/) sec
 Projects should pull in the relevant context for both humans (`contributing/`) and agents (for example `.agents/`) so that the project is self-documenting.
 See the [getting started](../shared/getting-started.md) section.
 
+## Local development services
+
+When the project runs a long-lived local process (preview server, database, emulator),
+follow [Local development services](../shared/software/local-dev-services.md).
+Do not copy framework default ports.
+On this operator's hosts, take a tranche from [Local development ports](../personal/local-dev-ports.md).
+
 ## CLI / standalone tools
 
 When the project **is** a shippable CLI or host tool (not only “a repo that uses CLIs”), also load:

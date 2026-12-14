@@ -48,6 +48,10 @@ For structuring software documentation (Diátaxis: tutorials, how-to guides, ref
 
 For standalone CUE modules (layout, imports, local replaces, schema authoring), see [Developing with CUE](./software/cue.md).
 
+For Astro (or similar) static sites (nested `website/` vs whole-project, loading existing Markdown, Pitchfork namespace from the yerk replica), see [Websites](./software/websites.md).
+
+For Linux graphical apps (AppImage, Flatpak, XDG launchers; not CLIs), see [Linux desktop GUI apps](./software/linux-desktop-apps.md).
+
 Software topic hub: [Software](./software/).
 
 ## Writing
@@ -87,6 +91,14 @@ When interacting with [host local context](./glossary.md#host-local-context), ag
 
 For operator-specific host paths and configuration procedures,
 see personal guidelines if they are loaded in this session (for example [Shell Configuration and Bimker](../personal/shell-and-bimker.md) in this repository).
+
+## Local development services
+
+Long-running preview servers, databases, and emulators share one host TCP space.
+Do not copy framework default ports as if they were unique.
+See [Local development services](./software/local-dev-services.md).
+On this operator's hosts, allocate from the Bimker catalog in
+[Local development ports](../personal/local-dev-ports.md).
 
 ## Remote Resource Caching
 
