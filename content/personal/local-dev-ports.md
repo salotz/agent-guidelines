@@ -71,18 +71,24 @@ At time of writing:
 
 ## Pitchfork on this host
 
-User config (linked by [`lib/setups/pitchfork.sh`](~/.bimker/lib/setups/pitchfork.sh)):
+Settings template (copied once, not a symlink):
+[`~/.bimker/lib/configs/pitchfork/config.toml`](~/.bimker/lib/configs/pitchfork/config.toml).
+Live file `~/.config/pitchfork/config.toml` also holds `[namespaces]`
+(host paths from `pitchfork-register-previews.sh`).
 
-[`~/.bimker/lib/configs/pitchfork/config.toml`](~/.bimker/lib/configs/pitchfork/config.toml)
-→ `~/.config/pitchfork/config.toml`
+Apply DNS/CA/443 and systemd --user with
+[`lib/loaders/pitchfork-proxy.sh`](~/.bimker/lib/loaders/pitchfork-proxy.sh)
+(occasional; after reboot or a pitchfork upgrade).
 
 Runtime state (not a catalog): `~/.local/state/pitchfork/`
 (supervisor claims, `state.toml`, logs, proxy CA).
 
 Sandboxed goose (`goose-examol`) may read/write those two trees
 (bimker ADR 0031). Existing sessions do not pick that up until restart.
-Do not enable the reverse proxy or run `pitchfork proxy setup` unless the
-operator asked (host DNS/PAC/sudo).
+
+Reverse proxy is **on** (HTTPS, `tld = localhost`, automatic names).
+This replica: [https://dev.personal-rfcs-master.localhost/](https://dev.personal-rfcs-master.localhost/).
+Agents still do not run the proxy loader (host DNS/CA/sudo).
 
 ## Agent rules
 

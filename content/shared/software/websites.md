@@ -109,7 +109,8 @@ Full layer rules: [Local development services](./local-dev-services.md).
 
 Nested sites get their own small `AGENTS.md` and `README.md`.
 Point at `contributing/development.md`.
-State the namespace and expect port in one line each.
+State the namespace, preview URL
+(`https://dev.<hyphenated-namespace>.localhost/`), and expect port in one line each.
 Do not paste the port tutorial into `pitchfork.toml` (short *why this number* comments only).
 
 ## GitHub Pages
@@ -182,7 +183,7 @@ Layout, hrefs, and chrome are fair game when the task is the site.
 - Scaffold `npm create astro` defaults onto port 4321 on a shared host.
 - Copy RFC or library Markdown into `src/content/` “so Astro can see it”.
 - Set Pitchfork `namespace` to the inner folder (`website`) when the yerk replica is `master`.
-- Enable Pitchfork shell auto-start or the reverse proxy from an agent session.
+- Enable Pitchfork shell auto-start, or run the host Pitchfork proxy loader, from an agent session.
 - Put bootstrap tutorials in `package.json` or `mise.toml`.
 - Publish a page that is missing from the primary sidebar
   (see [Software Documentation](./documentation.md#every-published-page-is-in-the-primary-nav)).

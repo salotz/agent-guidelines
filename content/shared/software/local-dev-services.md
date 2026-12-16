@@ -115,35 +115,59 @@ mise: `.mise.local.toml` for foreground tasks only.
 Pitchfork overwrites `PORT` from its own `port` field;
 do not expect `export PORT=…` to drive `mise run up`.
 
-## Reverse proxy (optional)
+## Reverse proxy
 
 Pitchfork can front the resolved port with a stable hostname so bookmarks
 survive bumping.
 That is **host** configuration (`~/.config/pitchfork/config.toml`), not a
 project file.
 
-Quick HTTP (no sudo):
+On this operator's hosts the proxy is **HTTPS** under `.localhost`.
+Use Pitchfork **automatic** hostnames (no host `[slugs]`, no absolute
+paths in Bimker):
+
+```text
+https://<daemon>.<project-label>.localhost/
+```
+
+`project-label` is the git root directory name unless the project sets
+`primary_label`. Nested `website/` would be `dev.master.localhost`.
+[`yerk://personal/rfcs/master`](yerk://personal/rfcs/master) sets
+`primary_label = "personal-rfcs-master"` →
+[https://dev.personal-rfcs-master.localhost/](https://dev.personal-rfcs-master.localhost/).
+
+`namespace` qualifies daemon ids only; it is not in the URL.
+Two git roots both named `master` collide — set `primary_label` in that
+project's `pitchfork.toml`.
+
+The daemon label is configurable (`proxy = "web"` to rename,
+`proxy = false` to omit). Default is the daemon id.
+
+Host settings (HTTPS, unprivileged listener, 443 redirect via setup):
 
 ```toml
-# user config
 [settings.proxy]
 enable = true
-https = false
-port = 8088
+https = true
+tld = "localhost"
+port = 8443
+auto_start = true
+sync_hosts = false
 ```
 
 Restart the supervisor after editing those settings
 (`pitchfork supervisor start --force`).
-Automatic hostname: `<daemon>.<project>.<tld>`
-(for example `dev.personal-personal-website-master.localhost` unless you set
-`proxy = "web"` / a namespace `--label`).
+On this host, stage then apply from Bimker (not from a project tree):
+
+```sh
+~/.bimker/lib/setups/pitchfork.sh
+~/.bimker/lib/loaders/pitchfork-proxy.sh --dry-run
+~/.bimker/lib/loaders/pitchfork-proxy.sh
+~/.bimker/lib/loaders/pitchfork-register-previews.sh
+```
+
+That is a host change with sudo; agents do not run the loader.
 Docs: [Port management](https://pitchfork.jdx.dev/guides/port-management.html).
-
-HTTPS, port 80/443, or custom DNS needs `pitchfork proxy setup` (preview with
-`--dry-run`).
-That is a host change: confirm with the operator first.
-
-Project daemons with a `port` get a hostname unless `proxy = false`.
 
 ## What not to do
 
